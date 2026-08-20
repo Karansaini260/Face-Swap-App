@@ -10,7 +10,7 @@ Experiments in **face swapping** using **OpenCV** and **dlib** landmarks.
 ## 🚀 Getting Started
 ```bash
 pip install -r requirements.txt
-jupyter notebook  # open Face_Swap.ipynb
+jupyter notebook
 ```
 
 ## 🛠️ Built With
